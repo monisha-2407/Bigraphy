@@ -1,0 +1,30 @@
+body{
+            background: linear-gradient(90deg,rgb(0, 0, 0),rgb(140, 42, 165),rgb(0,0,0));
+            color: blanchedalmond;
+            font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+#heading1,heading2{
+   color: rgb(215, 218, 32);
+
+}
+
+#heading3{
+    color: aqua;
+}
+
+#content{
+    color: darkgoldenrod;
+}
+
+#Image{
+    height: 200px;
+    width: 200px;
+    border: dotted hotpink;
+}
+
+.quotes{
+    font-style: unset;
+    font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif ;
+
+}
